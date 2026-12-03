@@ -1,0 +1,8 @@
+{
+  "name": "ScaleGrid",
+  "description": "Batch image resizer and multi-resolution format optimizer supporting WebP, AVIF, JPEG, and PNG exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
